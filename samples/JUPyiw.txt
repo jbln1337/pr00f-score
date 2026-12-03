@@ -1,0 +1,16 @@
+PR00F SCORE — Jupiter ($JUP)
+🟡 RISK 26/100 · MEDIUM
+
+Price $0.22906617 · Vol 24h $3.29M
+Liquidity $3.55M · FDV $1.57B · MCap $760.36M
+Pool age 1029d · Buys/Sells 24h 20899/20601
+Mint auth: revoked · Freeze auth: revoked
+Top-10 holders: 64.63%
+LP: JUP / SOL on meteora
+
+Why:
+• Top 10 holders own 65% of supply: heavy concentration (may include team vaults/pools).
+• Liquidity is just 0.23% of FDV: price can collapse on small sells.
+
+Not financial advice. Heuristic score from public data; it can miss scams. Do your own research.
+Data: CoinGecko API (onchain / GeckoTerminal) + Solana RPC

@@ -1,0 +1,83 @@
+{
+ "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+ "name": "Jupiter",
+ "symbol": "JUP",
+ "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+ "price_usd": 0.2290661719,
+ "fdv_usd": 1571734194.50693,
+ "mcap_usd": 760355196.922933,
+ "volume_24h_usd": 3285554.40720036,
+ "liquidity_usd": 3546851.9985157857,
+ "gt_score": 89.6103896103896,
+ "holders_count": 825263,
+ "is_honeypot": "unknown",
+ "dev_holding_pct": 0.0,
+ "pools": [
+  {
+   "name": "JUP / SOL",
+   "dex": "meteora",
+   "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+   "liquidity_usd": 1599537.8546,
+   "volume_24h_usd": 978447.341452911
+  },
+  {
+   "name": "JUP / SOL",
+   "dex": "orca",
+   "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+   "liquidity_usd": 482998.5383,
+   "volume_24h_usd": 689539.724133075
+  },
+  {
+   "name": "JUP / USDC",
+   "dex": "zerofi",
+   "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+   "liquidity_usd": 68023.2357,
+   "volume_24h_usd": 819650.953743018
+  },
+  {
+   "name": "JUP / USDC",
+   "dex": "meteora",
+   "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+   "liquidity_usd": 212098.5396,
+   "volume_24h_usd": 128427.811594126
+  },
+  {
+   "name": "JUP / JitoSOL",
+   "dex": "meteora",
+   "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+   "liquidity_usd": 350597.2774,
+   "volume_24h_usd": 60589.2607828926
+  }
+ ],
+ "pool_count": 20,
+ "buys_24h": 20899,
+ "sells_24h": 20601,
+ "sell_ratio": 0.496,
+ "price_change_24h_pct": -4.58,
+ "pool_created_at": "2024-02-08T02:04:35Z",
+ "pool_age_hours": 24695.6,
+ "mint_authority": "revoked",
+ "freeze_authority": "revoked",
+ "authority_source": "Solana RPC getAccountInfo",
+ "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+ "top10_pct": 64.63,
+ "top10_source": "CoinGecko holders",
+ "top1_pct": 24.776,
+ "lp": {
+  "main_pool": "JUP / SOL on meteora",
+  "main_pool_share_pct": 45.1,
+  "liq_to_fdv_pct": 0.226
+ },
+ "score": 26,
+ "label": "MEDIUM",
+ "reasons": [
+  {
+   "points": 18,
+   "text": "Top 10 holders own 65% of supply: heavy concentration (may include team vaults/pools)."
+  },
+  {
+   "points": 8,
+   "text": "Liquidity is just 0.23% of FDV: price can collapse on small sells."
+  }
+ ]
+}

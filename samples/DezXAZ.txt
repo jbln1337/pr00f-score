@@ -1,0 +1,16 @@
+PR00F SCORE — Bonk ($Bonk)
+🟢 RISK 14/100 · LOW
+
+Price $0.00000212 · Vol 24h $8.26M
+Liquidity $1.41M · FDV $186.47M · MCap $186.47M
+Pool age 1246d · Buys/Sells 24h 78058/76753
+Mint auth: revoked · Freeze auth: revoked
+Top-10 holders: 40.5534%
+LP: Bonk / SOL on orca
+
+Why:
+• Top 10 holders own 41% of supply.
+• Liquidity is 0.76% of FDV: thin.
+
+Not financial advice. Heuristic score from public data; it can miss scams. Do your own research.
+Data: CoinGecko API (onchain / GeckoTerminal) + Solana RPC

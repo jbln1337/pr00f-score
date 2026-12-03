@@ -1,0 +1,18 @@
+PR00F SCORE — Weird Cat ($WEIRDCAT)
+🟠 RISK 50/100 · HIGH
+
+Price $0.00000009 · Vol 24h $53.69
+Liquidity $71.36 · FDV $179.95 · MCap $179.95
+Pool age 0h · Buys/Sells 24h 32/32
+Mint auth: revoked · Freeze auth: revoked
+Top-10 holders: n/a
+LP: WEIRDCAT / SOL on pump-fun
+
+Why:
+• Holder concentration unavailable.
+• Liquidity is only $71: tiny, any sale moves the price a lot.
+• Pool is less than 1 hour old.
+• Low CoinGecko/GeckoTerminal trust score (20/100).
+
+Not financial advice. Heuristic score from public data; it can miss scams. Do your own research.
+Data: CoinGecko API (onchain / GeckoTerminal) + Solana RPC

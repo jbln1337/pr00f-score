@@ -1,0 +1,17 @@
+PR00F SCORE — wifout ($wifout)
+🟡 RISK 45/100 · MEDIUM
+
+Price $0.00000239 · Vol 24h $5.32K
+Liquidity $1.76K · FDV n/a · MCap n/a
+Pool age 0h · Buys/Sells 24h 88/85
+Mint auth: revoked · Freeze auth: revoked
+Top-10 holders: n/a
+LP: wifout / SOL on pump-fun
+
+Why:
+• Holder concentration unavailable.
+• Liquidity is only $1,760: tiny, any sale moves the price a lot.
+• Pool is less than 1 hour old.
+
+Not financial advice. Heuristic score from public data; it can miss scams. Do your own research.
+Data: CoinGecko API (onchain / GeckoTerminal) + Solana RPC

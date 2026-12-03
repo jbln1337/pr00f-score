@@ -1,0 +1,64 @@
+{
+ "address": "84vXLp6x8Tz9rpwevZeGdXoDpXXhxV1t49uBjtPcpump",
+ "name": "Weird Cat",
+ "symbol": "WEIRDCAT",
+ "image": "https://assets.geckoterminal.com/2gyfle3ly0iwaoo4rkya8n5mo04b",
+ "price_usd": 8.997684038e-08,
+ "fdv_usd": 179.95368076,
+ "mcap_usd": 179.95368076,
+ "volume_24h_usd": 53.6941374538,
+ "liquidity_usd": 71.36383034342711,
+ "gt_score": 19.74025974025974,
+ "holders_count": null,
+ "is_honeypot": "unknown",
+ "dev_holding_pct": 0.0,
+ "pools": [
+  {
+   "name": "WEIRDCAT / SOL",
+   "dex": "pump-fun",
+   "address": "7UpS4qdmgNyEFuMHLYSc2gpdBBvLNVPgiZaEJTM3v85c",
+   "liquidity_usd": 71.3216,
+   "volume_24h_usd": 53.6941374538
+  }
+ ],
+ "pool_count": 1,
+ "buys_24h": 32,
+ "sells_24h": 32,
+ "sell_ratio": 0.5,
+ "price_change_24h_pct": -95.5,
+ "pool_created_at": "2026-12-03T01:33:53Z",
+ "pool_age_hours": 0.1,
+ "mint_authority": "revoked",
+ "freeze_authority": "revoked",
+ "authority_source": "Solana RPC getAccountInfo",
+ "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+ "top10_pct": null,
+ "top10_source": null,
+ "top1_pct": null,
+ "top10_pct_rpc": null,
+ "lp": {
+  "main_pool": "WEIRDCAT / SOL on pump-fun",
+  "main_pool_share_pct": 99.9,
+  "liq_to_fdv_pct": 39.657
+ },
+ "score": 50,
+ "label": "HIGH",
+ "reasons": [
+  {
+   "points": 5,
+   "text": "Holder concentration unavailable."
+  },
+  {
+   "points": 25,
+   "text": "Liquidity is only $71: tiny, any sale moves the price a lot."
+  },
+  {
+   "points": 15,
+   "text": "Pool is less than 1 hour old."
+  },
+  {
+   "points": 5,
+   "text": "Low CoinGecko/GeckoTerminal trust score (20/100)."
+  }
+ ]
+}

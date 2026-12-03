@@ -1,0 +1,60 @@
+{
+ "address": "DWqEs174R2WVRrkENSmYNziLZpZtzzz1QG3wJoRhpump",
+ "name": "wifout",
+ "symbol": "wifout",
+ "image": "https://assets.geckoterminal.com/8pd4xk4evcybj67jrbqdqihhhuqg",
+ "price_usd": 2.386794255e-06,
+ "fdv_usd": null,
+ "mcap_usd": null,
+ "volume_24h_usd": 5318.0011251695,
+ "liquidity_usd": 1760.0944,
+ "gt_score": 42.857142857142854,
+ "holders_count": null,
+ "is_honeypot": "unknown",
+ "dev_holding_pct": 0.0,
+ "pools": [
+  {
+   "name": "wifout / SOL",
+   "dex": "pump-fun",
+   "address": "BtXyCY24xnzXK5ZkKS6X2gBFut5rd5NG4fnAcSoyteBv",
+   "liquidity_usd": 1760.0944,
+   "volume_24h_usd": 5318.0011251695
+  }
+ ],
+ "pool_count": 1,
+ "buys_24h": 88,
+ "sells_24h": 85,
+ "sell_ratio": 0.491,
+ "price_change_24h_pct": -31.18,
+ "pool_created_at": "2026-12-03T01:33:47Z",
+ "pool_age_hours": 0.1,
+ "mint_authority": "revoked",
+ "freeze_authority": "revoked",
+ "authority_source": "Solana RPC getAccountInfo",
+ "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+ "top10_pct": null,
+ "top10_source": null,
+ "top1_pct": null,
+ "top10_pct_rpc": null,
+ "lp": {
+  "main_pool": "wifout / SOL on pump-fun",
+  "main_pool_share_pct": 100.0,
+  "liq_to_fdv_pct": null
+ },
+ "score": 45,
+ "label": "MEDIUM",
+ "reasons": [
+  {
+   "points": 5,
+   "text": "Holder concentration unavailable."
+  },
+  {
+   "points": 25,
+   "text": "Liquidity is only $1,760: tiny, any sale moves the price a lot."
+  },
+  {
+   "points": 15,
+   "text": "Pool is less than 1 hour old."
+  }
+ ]
+}

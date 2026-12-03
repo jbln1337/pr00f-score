@@ -1,0 +1,83 @@
+{
+ "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+ "name": "Bonk",
+ "symbol": "Bonk",
+ "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+ "price_usd": 2.119169325e-06,
+ "fdv_usd": 186474744.781948,
+ "mcap_usd": 186474744.781941,
+ "volume_24h_usd": 8256245.68103918,
+ "liquidity_usd": 1412992.1748118491,
+ "gt_score": 61.99613636363637,
+ "holders_count": 1021308,
+ "is_honeypot": "unknown",
+ "dev_holding_pct": 0.0,
+ "pools": [
+  {
+   "name": "Bonk / USDC",
+   "dex": "meteora",
+   "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+   "liquidity_usd": 196923.009,
+   "volume_24h_usd": 2679207.56793337
+  },
+  {
+   "name": "Bonk / SOL",
+   "dex": "orca",
+   "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+   "liquidity_usd": 216114.2968,
+   "volume_24h_usd": 2090812.99202016
+  },
+  {
+   "name": "Bonk / USDC",
+   "dex": "zerofi",
+   "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+   "liquidity_usd": 64398.0622,
+   "volume_24h_usd": 39998.4211027709
+  },
+  {
+   "name": "Bonk / SOL",
+   "dex": "meteora",
+   "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+   "liquidity_usd": 49424.5163,
+   "volume_24h_usd": 21098.7486567838
+  },
+  {
+   "name": "LUCKYDOG / Bonk",
+   "dex": "raydium",
+   "address": "G91ETYfrL8RUhVqFeMoNKyW67F8qK5DxvwyaEm9JjRWP",
+   "liquidity_usd": 3688.6283,
+   "volume_24h_usd": 245491.14770126
+  }
+ ],
+ "pool_count": 20,
+ "buys_24h": 78058,
+ "sells_24h": 76753,
+ "sell_ratio": 0.496,
+ "price_change_24h_pct": 0.43,
+ "pool_created_at": "2023-07-05T14:33:04Z",
+ "pool_age_hours": 29915.1,
+ "mint_authority": "revoked",
+ "freeze_authority": "revoked",
+ "authority_source": "Solana RPC getAccountInfo",
+ "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+ "top10_pct": 40.5534,
+ "top10_source": "CoinGecko holders",
+ "top1_pct": 10.3951,
+ "lp": {
+  "main_pool": "Bonk / SOL on orca",
+  "main_pool_share_pct": 15.3,
+  "liq_to_fdv_pct": 0.758
+ },
+ "score": 14,
+ "label": "LOW",
+ "reasons": [
+  {
+   "points": 10,
+   "text": "Top 10 holders own 41% of supply."
+  },
+  {
+   "points": 4,
+   "text": "Liquidity is 0.76% of FDV: thin."
+  }
+ ]
+}
