@@ -1,0 +1,8 @@
+name = "pr00f-score"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+[assets]
+directory = "./web"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]

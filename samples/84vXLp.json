@@ -17,7 +17,7 @@
    "name": "WEIRDCAT / SOL",
    "dex": "pump-fun",
    "address": "7UpS4qdmgNyEFuMHLYSc2gpdBBvLNVPgiZaEJTM3v85c",
-   "liquidity_usd": 71.3216,
+   "liquidity_usd": 71.3894,
    "volume_24h_usd": 53.6941374538
   }
  ],
@@ -38,7 +38,7 @@
  "top10_pct_rpc": null,
  "lp": {
   "main_pool": "WEIRDCAT / SOL on pump-fun",
-  "main_pool_share_pct": 99.9,
+  "main_pool_share_pct": 100.0,
   "liq_to_fdv_pct": 39.657
  },
  "score": 50,

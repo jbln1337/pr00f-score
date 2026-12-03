@@ -4,6 +4,8 @@
 Telegram bot + web/Mini App. Built for the CoinGecko × Superteam *Long Tail* hackathon, Consumer Apps track.
 No buy buttons, no wallet balances: read-only token check. Not financial advice.
 
+**Live demo:** https://pr00f-score.pr00f.workers.dev
+
 Screenshots (dark terminal UI): `shots/jup.png`, `shots/bonk.png`, `shots/pump.png`. Raw outputs: `samples/`.
 
 ## Setup (≈1 minute, Python 3.9+, no dependencies)
@@ -16,6 +18,14 @@ python3 score.py <MINT>     # CLI report
 The key lives only in the backend (`server.py`/`bot.py`); the browser calls `/api/score?address=…`. `.env` is git-ignored.
 Optional `SOLANA_RPC_URL` (private RPC) makes top-holder fallback more reliable; free public RPCs are rate-limited.
 For a Telegram Mini App, host `server.py` over HTTPS and set it as the bot's menu-button web app URL.
+
+## Deploy on Cloudflare Workers
+`src/worker.js` is a JS port of `server.py` (same scoring). `src/worker.bundle.js` is the same worker with `web/index.html` inlined (what runs in the live demo).
+```bash
+npx wrangler deploy                         # uses wrangler.toml, serves web/ as assets
+npx wrangler secret put COINGECKO_API_KEY   # paste your key; never commit it
+```
+The Worker returns a JSON error if the secret is missing.
 
 ## How CoinGecko API is used (core)
 Base `https://pro-api.coingecko.com/api/v3/onchain/networks/solana`, header `x-cg-pro-api-key`:
