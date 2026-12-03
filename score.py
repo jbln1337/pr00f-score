@@ -30,8 +30,12 @@ def cg(path):
             raise
 
 def rpc(method, params):
-    """Try SOLANA_RPC_URL first, then free public endpoints (rate-limited; a private RPC is better)."""
-    urls = [u for u in (os.environ.get("SOLANA_RPC_URL"), "https://solana-rpc.publicnode.com",
+    """If HELIUS_API_KEY is set, use Helius first, then SOLANA_RPC_URL, then public endpoints."""
+    urls = []
+    helius = os.environ.get("HELIUS_API_KEY")
+    if helius:
+        urls.append(f"https://mainnet.helius-rpc.com/?api-key={helius}")
+    urls += [u for u in (os.environ.get("SOLANA_RPC_URL"), "https://solana-rpc.publicnode.com",
                         "https://api.mainnet-beta.solana.com") if u]
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode()
     for url in dict.fromkeys(urls):

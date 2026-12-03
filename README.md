@@ -16,7 +16,7 @@ python3 bot.py              # Telegram bot (needs BOT_TOKEN in .env)
 python3 score.py <MINT>     # CLI report
 ```
 The key lives only in the backend (`server.py`/`bot.py`); the browser calls `/api/score?address=…`. `.env` is git-ignored.
-Optional `SOLANA_RPC_URL` (private RPC) makes top-holder fallback more reliable; free public RPCs are rate-limited.
+Optional `HELIUS_API_KEY` (free Helius account) is used for all Solana RPC calls and is what makes top-10 holders work on fresh tokens. Free public RPCs often omit that data. You can still set `SOLANA_RPC_URL` as a fallback/override.
 For a Telegram Mini App, host `server.py` over HTTPS and set it as the bot's menu-button web app URL.
 
 ## Deploy on Cloudflare Workers
@@ -24,8 +24,9 @@ For a Telegram Mini App, host `server.py` over HTTPS and set it as the bot's men
 ```bash
 npx wrangler deploy                         # uses wrangler.toml, serves web/ as assets
 npx wrangler secret put COINGECKO_API_KEY   # paste your key; never commit it
+npx wrangler secret put HELIUS_API_KEY      # optional; never commit it
 ```
-The Worker returns a JSON error if the secret is missing.
+The Worker returns a JSON error if the CoinGecko secret is missing. Redeploys must keep existing `secret_text` bindings.
 
 ## How CoinGecko API is used (core)
 Base `https://pro-api.coingecko.com/api/v3/onchain/networks/solana`, header `x-cg-pro-api-key`:
@@ -39,7 +40,7 @@ Every number except the authority flags comes from CoinGecko; the score is compu
 ## How Solana is used
 - Solana JSON-RPC `getAccountInfo` (jsonParsed) reads the SPL **mint account** directly: mint authority, freeze authority, supply, decimals, token program. This is the source of truth for authorities (CoinGecko flags are the fallback).
 - Supply from RPC × CoinGecko price gives FDV when CoinGecko has none (new bonding-curve tokens).
-- `getTokenLargestAccounts` computes top-10 concentration when CoinGecko has no holder data (needs an RPC that allows it).
+- `getTokenLargestAccounts` computes top-10 concentration when CoinGecko has no holder data. With `HELIUS_API_KEY` this works on fresh pump.fun tokens; public RPCs often refuse or omit it.
 
 ## Scoring (`score.py`, transparent heuristics)
 Points add up to 100: active mint authority (25), active freeze (20), honeypot flag (40), top-10 concentration (up to 25), liquidity size (up to 25), pool age (up to 15), liquidity/FDV (up to 8), sell pressure (8), low GT score (5), dev holding (8). Every point is explained in the report. LOW <25, MEDIUM <50, HIGH <75, EXTREME ≥75.
@@ -50,7 +51,7 @@ PR00F is an existing Solana token-check project (bot @ProofL7srBot, pr00fapp.com
 ## Limitations
 - Heuristic, can miss scams or flag legit tokens (e.g. team vaults count as top holders). Not financial advice.
 - LP burn/lock status isn't exposed by the API; LP info = main pool, DEX, liquidity share, liquidity/FDV.
-- Fresh pump.fun tokens may lack holder data on free RPC (shown as n/a, scored as a small risk).
+- Without `HELIUS_API_KEY`, fresh pump.fun tokens may lack holder data on free public RPC (shown as n/a, scored as a small risk).
 
 ## Attribution
 Market, pool and security data provided by [CoinGecko API](https://www.coingecko.com/en/api) (onchain data via GeckoTerminal). Shown in the UI footer and in every bot report.

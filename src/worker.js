@@ -1,4 +1,4 @@
-// PR00F Score on Cloudflare Workers: port of score.py + server.py. Secret: COINGECKO_API_KEY. Optional var SOLANA_RPC_URL.
+// PR00F Score on Cloudflare Workers: port of score.py + server.py. Secret: COINGECKO_API_KEY. Optional: HELIUS_API_KEY, SOLANA_RPC_URL.
 const CG = "https://pro-api.coingecko.com/api/v3/onchain/networks/solana";
 const ADDR = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
 const NFA = "Not financial advice. Heuristic score from public data; it can miss scams. Do your own research.";
@@ -16,7 +16,10 @@ async function cg(env, path) {
   }
 }
 async function rpc(env, method, params) {
-  const urls = [...new Set([env.SOLANA_RPC_URL, "https://solana-rpc.publicnode.com", "https://api.mainnet-beta.solana.com"].filter(Boolean))];
+  const urls = [...new Set([
+    env.HELIUS_API_KEY ? `https://mainnet.helius-rpc.com/?api-key=${env.HELIUS_API_KEY}` : null,
+    env.SOLANA_RPC_URL, "https://solana-rpc.publicnode.com", "https://api.mainnet-beta.solana.com"
+  ].filter(Boolean))];
   for (const u of urls) {
     try {
       const r = await fetch(u, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }), signal: AbortSignal.timeout(8000) });
